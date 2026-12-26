@@ -1,0 +1,26 @@
+# PlatformIO / ESP-IDF build outputs
+.pio/
+.pioenvs/
+.piolibdeps/
+build/
+managed_components/
+dependencies.lock
+sdkconfig.old
+
+# Local non-source archives (firmware binaries, drivers, flash tools, old zips)
+local_archive/
+*.bin
+*.elf
+*.map
+*.hex
+*.exe
+*.zip
+
+# Editor & OS files
+.vscode/
+.idea/
+.clang_complete
+.gcc-*
+.DS_Store
+Thumbs.db
+*~
